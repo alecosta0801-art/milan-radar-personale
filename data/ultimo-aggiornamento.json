@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-05T20:40:45Z",
-  "finishedAt": "2026-12-05T20:41:48Z",
+  "startedAt": "2026-12-06T07:47:37Z",
+  "finishedAt": "2026-12-06T07:48:40Z",
   "ok": true,
   "steps": {
     "calendar": {
@@ -15,14 +15,14 @@
       "total": 22,
       "limited": 2,
       "errors": 3,
-      "changed": 9
+      "changed": 10
     },
     "catalog": {
       "ok": true,
       "assignments": 12,
       "opportunities": 5,
       "territories": 249,
-      "generatedAt": "2026-12-05T20:41:48Z",
+      "generatedAt": "2026-12-06T07:48:40Z",
       "milanFixtures": 38,
       "milanBroadcasters": 6,
       "milanExactObservations": 6,
