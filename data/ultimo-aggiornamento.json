@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-06T20:42:24Z",
-  "finishedAt": "2026-12-06T20:43:23Z",
+  "startedAt": "2026-12-07T08:32:27Z",
+  "finishedAt": "2026-12-07T08:33:25Z",
   "ok": true,
   "steps": {
     "calendar": {
@@ -11,18 +11,18 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "sources": {
-      "ok": 17,
+      "ok": 15,
       "total": 22,
-      "limited": 2,
+      "limited": 4,
       "errors": 3,
-      "changed": 10
+      "changed": 9
     },
     "catalog": {
       "ok": true,
       "assignments": 12,
       "opportunities": 5,
       "territories": 249,
-      "generatedAt": "2026-12-06T20:43:23Z",
+      "generatedAt": "2026-12-07T08:33:25Z",
       "milanFixtures": 38,
       "milanBroadcasters": 6,
       "milanExactObservations": 6,
