@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-07T08:32:27Z",
-  "finishedAt": "2026-12-07T08:33:25Z",
+  "startedAt": "2026-12-08T02:17:14Z",
+  "finishedAt": "2026-12-08T02:18:21Z",
   "ok": true,
   "steps": {
     "calendar": {
@@ -22,7 +22,7 @@
       "assignments": 12,
       "opportunities": 5,
       "territories": 249,
-      "generatedAt": "2026-12-07T08:33:25Z",
+      "generatedAt": "2026-12-08T02:18:21Z",
       "milanFixtures": 38,
       "milanBroadcasters": 6,
       "milanExactObservations": 6,
