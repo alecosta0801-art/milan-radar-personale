@@ -2,18 +2,18 @@
   "schemaVersion": 3,
   "product": "Milan Radar by CalcioDove",
   "season": "2026-27",
-  "generatedAt": "2026-12-11T15:23:05Z",
+  "generatedAt": "2026-12-12T09:45:18Z",
   "editorialUpdatedAt": "2026-08-24T12:00:00Z",
   "coverage": {
     "territoriesCompared": 249,
     "standard": "ISO 3166-1 alpha-2",
     "sourcesRegistered": 22,
-    "sourcesReachable": 17,
-    "sourcesLimited": 2,
-    "sourcesErrored": 3,
+    "sourcesReachable": 16,
+    "sourcesLimited": 4,
+    "sourcesErrored": 2,
     "confirmedAssignments": 12,
     "selectivePrograms": 5,
-    "reviewCandidates": 23,
+    "reviewCandidates": 22,
     "meaning": "Ogni territorio è confrontato con il catalogo e le fonti registrate. Non esiste un registro mondiale ufficiale che provi l'assenza assoluta di altre trasmissioni."
   },
   "policy": {
@@ -493,7 +493,7 @@
       "broadcaster": "Digi Sport 2 — palinsesto",
       "sourceId": "digi-program-2",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-11T15:22:17Z",
+      "detectedAt": "2026-12-12T09:45:03Z",
       "mediaSignals": [
         "LIVE",
         "HIGHLIGHTS"
@@ -512,7 +512,7 @@
       "broadcaster": "Digi Sport 3 — palinsesto",
       "sourceId": "digi-program-3",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-3",
-      "detectedAt": "2026-12-11T15:22:18Z",
+      "detectedAt": "2026-12-12T09:45:04Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -530,7 +530,7 @@
       "broadcaster": "Digi Sport 4 — palinsesto",
       "sourceId": "digi-program-4",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-4",
-      "detectedAt": "2026-12-11T15:22:20Z",
+      "detectedAt": "2026-12-12T09:45:06Z",
       "mediaSignals": [
         "HIGHLIGHTS"
       ],
@@ -548,7 +548,7 @@
       "broadcaster": "Digi Sport 1 — palinsesto",
       "sourceId": "digi-program-1",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-1",
-      "detectedAt": "2026-12-11T15:22:16Z",
+      "detectedAt": "2026-12-12T09:45:01Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -566,7 +566,7 @@
       "broadcaster": "Digi Sport 2 — palinsesto",
       "sourceId": "digi-program-2",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-11T15:22:17Z",
+      "detectedAt": "2026-12-12T09:45:03Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -584,7 +584,7 @@
       "broadcaster": "Digi Sport 3 — palinsesto",
       "sourceId": "digi-program-3",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-3",
-      "detectedAt": "2026-12-11T15:22:18Z",
+      "detectedAt": "2026-12-12T09:45:04Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -602,62 +602,9 @@
       "broadcaster": "Digi Sport 4 — palinsesto",
       "sourceId": "digi-program-4",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-4",
-      "detectedAt": "2026-12-11T15:22:20Z",
+      "detectedAt": "2026-12-12T09:45:06Z",
       "mediaSignals": [
         "HIGHLIGHTS"
-      ],
-      "reason": "Le due squadre compaiono vicine nella fonte monitorata; diretta integrale, gratuità, data, territorio e canale richiedono verifica editoriale.",
-      "automaticConfirmation": false
-    },
-    {
-      "id": "auto-cbs-golazo-schedule-401874775",
-      "state": "REVIEW",
-      "eventId": "401874775",
-      "priorityTeam": null,
-      "territories": [
-        "US"
-      ],
-      "broadcaster": "CBS Sports Golazo Network",
-      "sourceId": "cbs-golazo-schedule",
-      "sourceUrl": "https://www.cbssports.com/watch/cbs-sports-golazo-network",
-      "detectedAt": "2026-12-11T15:23:00Z",
-      "mediaSignals": [],
-      "reason": "Le due squadre compaiono vicine nella fonte monitorata; diretta integrale, gratuità, data, territorio e canale richiedono verifica editoriale.",
-      "automaticConfirmation": false
-    },
-    {
-      "id": "auto-digi-program-2-401874775",
-      "state": "REVIEW",
-      "eventId": "401874775",
-      "priorityTeam": null,
-      "territories": [
-        "RO"
-      ],
-      "broadcaster": "Digi Sport 2 — palinsesto",
-      "sourceId": "digi-program-2",
-      "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-11T15:22:17Z",
-      "mediaSignals": [
-        "LIVE",
-        "HIGHLIGHTS"
-      ],
-      "reason": "Le due squadre compaiono vicine nella fonte monitorata; diretta integrale, gratuità, data, territorio e canale richiedono verifica editoriale.",
-      "automaticConfirmation": false
-    },
-    {
-      "id": "auto-digi-program-4-401874775",
-      "state": "REVIEW",
-      "eventId": "401874775",
-      "priorityTeam": null,
-      "territories": [
-        "RO"
-      ],
-      "broadcaster": "Digi Sport 4 — palinsesto",
-      "sourceId": "digi-program-4",
-      "sourceUrl": "https://www.digisport.ro/program-tv/digisport-4",
-      "detectedAt": "2026-12-11T15:22:20Z",
-      "mediaSignals": [
-        "LIVE"
       ],
       "reason": "Le due squadre compaiono vicine nella fonte monitorata; diretta integrale, gratuità, data, territorio e canale richiedono verifica editoriale.",
       "automaticConfirmation": false
@@ -673,7 +620,7 @@
       "broadcaster": "Digi Sport 2 — palinsesto",
       "sourceId": "digi-program-2",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-11T15:22:17Z",
+      "detectedAt": "2026-12-12T09:45:03Z",
       "mediaSignals": [
         "LIVE",
         "HIGHLIGHTS"
@@ -692,7 +639,7 @@
       "broadcaster": "Digi Sport 2 — palinsesto",
       "sourceId": "digi-program-2",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-11T15:22:17Z",
+      "detectedAt": "2026-12-12T09:45:03Z",
       "mediaSignals": [
         "LIVE",
         "HIGHLIGHTS"
@@ -711,10 +658,26 @@
       "broadcaster": "Digi Sport 4 — palinsesto",
       "sourceId": "digi-program-4",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-4",
-      "detectedAt": "2026-12-11T15:22:20Z",
+      "detectedAt": "2026-12-12T09:45:06Z",
       "mediaSignals": [
         "HIGHLIGHTS"
       ],
+      "reason": "Le due squadre compaiono vicine nella fonte monitorata; diretta integrale, gratuità, data, territorio e canale richiedono verifica editoriale.",
+      "automaticConfirmation": false
+    },
+    {
+      "id": "auto-cbs-golazo-schedule-401874820",
+      "state": "REVIEW",
+      "eventId": "401874820",
+      "priorityTeam": null,
+      "territories": [
+        "US"
+      ],
+      "broadcaster": "CBS Sports Golazo Network",
+      "sourceId": "cbs-golazo-schedule",
+      "sourceUrl": "https://www.cbssports.com/watch/cbs-sports-golazo-network",
+      "detectedAt": "2026-12-12T09:45:11Z",
+      "mediaSignals": [],
       "reason": "Le due squadre compaiono vicine nella fonte monitorata; diretta integrale, gratuità, data, territorio e canale richiedono verifica editoriale.",
       "automaticConfirmation": false
     },
@@ -729,7 +692,7 @@
       "broadcaster": "Digi Sport 2 — palinsesto",
       "sourceId": "digi-program-2",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-11T15:22:17Z",
+      "detectedAt": "2026-12-12T09:45:03Z",
       "mediaSignals": [],
       "reason": "Le due squadre compaiono vicine nella fonte monitorata; diretta integrale, gratuità, data, territorio e canale richiedono verifica editoriale.",
       "automaticConfirmation": false
@@ -745,7 +708,7 @@
       "broadcaster": "Digi Sport 3 — palinsesto",
       "sourceId": "digi-program-3",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-3",
-      "detectedAt": "2026-12-11T15:22:18Z",
+      "detectedAt": "2026-12-12T09:45:04Z",
       "mediaSignals": [
         "LIVE",
         "HIGHLIGHTS"
@@ -764,7 +727,7 @@
       "broadcaster": "Digi Sport 3 — palinsesto",
       "sourceId": "digi-program-3",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-3",
-      "detectedAt": "2026-12-11T15:22:18Z",
+      "detectedAt": "2026-12-12T09:45:04Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -782,9 +745,28 @@
       "broadcaster": "Digi Sport 4 — palinsesto",
       "sourceId": "digi-program-4",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-4",
-      "detectedAt": "2026-12-11T15:22:20Z",
+      "detectedAt": "2026-12-12T09:45:06Z",
       "mediaSignals": [
         "LIVE"
+      ],
+      "reason": "Le due squadre compaiono vicine nella fonte monitorata; diretta integrale, gratuità, data, territorio e canale richiedono verifica editoriale.",
+      "automaticConfirmation": false
+    },
+    {
+      "id": "auto-digi-program-2-401875016",
+      "state": "REVIEW",
+      "eventId": "401875016",
+      "priorityTeam": null,
+      "territories": [
+        "RO"
+      ],
+      "broadcaster": "Digi Sport 2 — palinsesto",
+      "sourceId": "digi-program-2",
+      "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
+      "detectedAt": "2026-12-12T09:45:03Z",
+      "mediaSignals": [
+        "LIVE",
+        "HIGHLIGHTS"
       ],
       "reason": "Le due squadre compaiono vicine nella fonte monitorata; diretta integrale, gratuità, data, territorio e canale richiedono verifica editoriale.",
       "automaticConfirmation": false
@@ -800,7 +782,7 @@
       "broadcaster": "Digi Sport 2 — palinsesto",
       "sourceId": "digi-program-2",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-11T15:22:17Z",
+      "detectedAt": "2026-12-12T09:45:03Z",
       "mediaSignals": [
         "LIVE",
         "HIGHLIGHTS"
@@ -819,7 +801,7 @@
       "broadcaster": "Digi Sport 4 — palinsesto",
       "sourceId": "digi-program-4",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-4",
-      "detectedAt": "2026-12-11T15:22:20Z",
+      "detectedAt": "2026-12-12T09:45:06Z",
       "mediaSignals": [
         "HIGHLIGHTS"
       ],
@@ -1393,9 +1375,9 @@
       "role": "palinsesto prioritario Milan",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:14Z",
-      "lastSuccessAt": "2026-12-11T15:22:14Z",
-      "contentHash": "3a6f6971dbdce5e273eb724b6ba45ad24263b89bc47f308c21308eb34c3069a8",
+      "checkedAt": "2026-12-12T09:44:56Z",
+      "lastSuccessAt": "2026-12-12T09:44:57Z",
+      "contentHash": "a65030ca0ea8cb865f81bea007022be49b746e7ef1a3869b4adf362ac5176d69",
       "contentChanged": true,
       "note": "Priorità Milan. Una voce di palinsesto diventa candidata, mai conferma automatica.",
       "status": "CHANGED",
@@ -1414,8 +1396,8 @@
       "role": "territorio e geoblocco",
       "automation": "HEALTH_ONLY",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:14Z",
-      "lastSuccessAt": "2026-12-11T15:22:15Z",
+      "checkedAt": "2026-12-12T09:44:57Z",
+      "lastSuccessAt": "2026-12-12T09:44:59Z",
       "contentHash": "5df3979a33b9d83c611321a364c65f3b0136b3de8c59b14e7d7a5532d6102c51",
       "contentChanged": false,
       "note": "RSI limita la diretta streaming alla Svizzera e dichiara che le protezioni intervengono anche con VPN.",
@@ -1435,9 +1417,9 @@
       "role": "palinsesto prioritario Milan",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:15Z",
-      "lastSuccessAt": "2026-12-11T15:22:16Z",
-      "contentHash": "0cbb84de49af433f80d0f9cb3831768d06dcc735347b90d854c118e47bb39635",
+      "checkedAt": "2026-12-12T09:44:59Z",
+      "lastSuccessAt": "2026-12-12T09:45:01Z",
+      "contentHash": "a5712775f5712d0de163fe21a148d07193379d97449966e39045cd15e45cdaf4",
       "contentChanged": true,
       "note": "Priorità Milan. Il palinsesto può provare il canale, non la gratuità dell'accesso online.",
       "status": "CHANGED",
@@ -1456,9 +1438,9 @@
       "role": "palinsesto prioritario Milan",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:16Z",
-      "lastSuccessAt": "2026-12-11T15:22:17Z",
-      "contentHash": "0e1605dec3024a52e8aa6c00fa462660c0d8d018a63ffc07911dc8593502c7ff",
+      "checkedAt": "2026-12-12T09:45:01Z",
+      "lastSuccessAt": "2026-12-12T09:45:03Z",
+      "contentHash": "35eb74cdc0e8c48ddd8ebcd83640b53cfcbd6efec14d593b3b899f7ca7dc557b",
       "contentChanged": true,
       "note": "Priorità Milan. Il palinsesto può provare il canale, non la gratuità dell'accesso online.",
       "status": "CHANGED",
@@ -1477,9 +1459,9 @@
       "role": "palinsesto prioritario Milan",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:17Z",
-      "lastSuccessAt": "2026-12-11T15:22:18Z",
-      "contentHash": "d4d7d95f822f1e2f4dc3a4f0b8854826e57e715d88ab994490cb4a07a9b2d5a1",
+      "checkedAt": "2026-12-12T09:45:03Z",
+      "lastSuccessAt": "2026-12-12T09:45:04Z",
+      "contentHash": "cff870e574344de6e2e2055f0136047139dd02093b6a2e931d59d38b4c2c220d",
       "contentChanged": true,
       "note": "Fonte puntuale di Milan–Venezia del 28 agosto 2026; streaming riservato agli abbonati Digi Romania.",
       "status": "CHANGED",
@@ -1498,9 +1480,9 @@
       "role": "palinsesto prioritario Milan",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:18Z",
-      "lastSuccessAt": "2026-12-11T15:22:20Z",
-      "contentHash": "d98b8ab74a992ba9188119eb7d340215710117302d3be601e27e8e04364d2ab6",
+      "checkedAt": "2026-12-12T09:45:04Z",
+      "lastSuccessAt": "2026-12-12T09:45:06Z",
+      "contentHash": "b0426af366ce811d8bc2e2ba31bc00b0e7c4728766021050a81e2318a14dd062",
       "contentChanged": true,
       "note": "Priorità Milan. Il palinsesto può provare il canale, non la gratuità dell'accesso online.",
       "status": "CHANGED",
@@ -1519,9 +1501,9 @@
       "role": "requisiti di accesso",
       "automation": "HEALTH_ONLY",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:20Z",
-      "lastSuccessAt": "2026-12-11T15:22:22Z",
-      "contentHash": "a7ea73302bf1b1d64b025703216d53c368ea8bac7afb697fd7165d7b41cdf4fd",
+      "checkedAt": "2026-12-12T09:45:06Z",
+      "lastSuccessAt": "2026-12-12T09:45:09Z",
+      "contentHash": "ba3f3711c6dbe9c97141876ed944b7fd172bbb4181666faae3fe0d18ab989ddc",
       "contentChanged": true,
       "note": "La fonte indica la visione digisport.ro/app per gli abbonati Digi Romania: non è accesso liberamente gratuito.",
       "status": "CHANGED",
@@ -1540,8 +1522,8 @@
       "role": "diritti e prime selezioni",
       "automation": "HEALTH_ONLY",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:22Z",
-      "lastSuccessAt": "2026-12-11T15:22:22Z",
+      "checkedAt": "2026-12-12T09:45:09Z",
+      "lastSuccessAt": "2026-12-12T09:45:09Z",
       "contentHash": "170c6ef41a5cdbff68b8b32f2f669f86de46f5a7fde2186e07b1683b01adb2aa",
       "contentChanged": false,
       "note": "Fonte ufficiale del pacchetto BBC; le nuove selezioni possono essere pubblicate su pagine diverse.",
@@ -1561,8 +1543,8 @@
       "role": "territorio, account e licenza",
       "automation": "HEALTH_ONLY",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:22Z",
-      "lastSuccessAt": "2026-12-11T15:22:22Z",
+      "checkedAt": "2026-12-12T09:45:09Z",
+      "lastSuccessAt": "2026-12-12T09:45:10Z",
       "contentHash": "3c5eda21b8767b6e0d724be0131f6d039b0dbf53b7f0113ff777ff8129b367f2",
       "contentChanged": false,
       "note": "BBC richiede presenza nel Regno Unito, account BBC e licenza TV per iPlayer.",
@@ -1582,14 +1564,15 @@
       "role": "palinsesto prioritario Milan",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:22Z",
-      "lastSuccessAt": "2026-11-27T21:27:02Z",
-      "contentHash": "8f7753b4f4e5728725f1ede48ab563381b40ad16081a62950e33f7e81ba6967d",
-      "contentChanged": false,
+      "checkedAt": "2026-12-12T09:45:10Z",
+      "lastSuccessAt": "2026-12-12T09:45:10Z",
+      "contentHash": "6c10284232a2a789610aff9c94ec3e79389b37d5e6c03b04c50544709664f146",
+      "contentChanged": true,
       "note": "Nessun diritto Serie A 2026/27 è presunto. Ogni eventuale rilevazione resta in revisione.",
-      "status": "ERROR",
-      "httpStatus": null,
-      "error": "The read operation timed out"
+      "status": "CHANGED",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "id": "itvx-serie-a-history",
@@ -1602,14 +1585,14 @@
       "role": "controllo evidenza storica",
       "automation": "HEALTH_ONLY",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:40Z",
+      "checkedAt": "2026-12-12T09:45:10Z",
       "lastSuccessAt": null,
       "contentHash": null,
       "contentChanged": false,
       "note": "La vecchia pagina del 2024 oggi restituisce pagina non trovata; non prova la stagione 2026/27.",
       "status": "ERROR",
-      "httpStatus": null,
-      "error": "The read operation timed out"
+      "httpStatus": 404,
+      "error": "HTTP 404"
     },
     {
       "id": "cbs-golazo-schedule",
@@ -1622,9 +1605,9 @@
       "role": "pagina canale e possibili palinsesti",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:22:59Z",
-      "lastSuccessAt": "2026-12-11T15:23:00Z",
-      "contentHash": "864c5a9d4df6c6342851f0d5b84b5eff61ecf70b8d5daa7ca34d7f1c7839e3da",
+      "checkedAt": "2026-12-12T09:45:11Z",
+      "lastSuccessAt": "2026-12-12T09:45:11Z",
+      "contentHash": "a1926dd3213f9a70cbad519d4d6aad6cc2061066358964b1180db371d81546a2",
       "contentChanged": true,
       "note": "Pagina mista: ogni rilevazione è soltanto candidata, mai conferma automatica.",
       "status": "CHANGED",
@@ -1643,8 +1626,8 @@
       "role": "diritti territoriali",
       "automation": "HEALTH_ONLY",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:23:00Z",
-      "lastSuccessAt": "2026-12-11T15:23:00Z",
+      "checkedAt": "2026-12-12T09:45:11Z",
+      "lastSuccessAt": "2026-12-12T09:45:12Z",
       "contentHash": "a8a38c26ecf342d89536351fc36c77204d2ed6f8fe42a495afcbb514248963ed",
       "contentChanged": false,
       "note": "Prova i diritti CBS, non la gratuità della singola partita.",
@@ -1664,9 +1647,9 @@
       "role": "palinsesto prioritario Milan",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:23:00Z",
-      "lastSuccessAt": "2026-12-11T15:23:01Z",
-      "contentHash": "9c806385d6e8323bf581db96bc2c056127c078cda605bd251551a5d379aa08a2",
+      "checkedAt": "2026-12-12T09:45:12Z",
+      "lastSuccessAt": "2026-12-12T09:45:13Z",
+      "contentHash": "6589c5dfe7fde1d7c04c5fbdd9e28c1428b44537e5b3bd02eb821d01b1640f87",
       "contentChanged": true,
       "note": "Solo una pagina video live puntuale può provare la partita; score e articoli non bastano.",
       "status": "CHANGED",
@@ -1685,9 +1668,9 @@
       "role": "risultati, non prova video",
       "automation": "HEALTH_ONLY",
       "priorityMilan": true,
-      "checkedAt": "2026-12-11T15:23:01Z",
-      "lastSuccessAt": "2026-12-11T15:23:02Z",
-      "contentHash": "0b6532807042bc3bc06ed07290eb78c50e22a37754fff7f9c3288b9fd64b9d37",
+      "checkedAt": "2026-12-12T09:45:13Z",
+      "lastSuccessAt": "2026-12-12T09:45:15Z",
+      "contentHash": "b96159e203b986ad3ff7037362e574d6b6cccc73f0d0a501c3a72ba058c704b1",
       "contentChanged": true,
       "note": "Pagina risultati/cronaca: non equivale a una diretta video Auvio.",
       "status": "CHANGED",
@@ -1706,15 +1689,14 @@
       "role": "condizioni di gratuità",
       "automation": "HEALTH_ONLY",
       "priorityMilan": false,
-      "checkedAt": "2026-12-11T15:23:02Z",
+      "checkedAt": "2026-12-12T09:45:15Z",
       "lastSuccessAt": "2026-12-11T15:23:03Z",
       "contentHash": "c525a5843ac991b8fefe35a1ed3ab1c72c3ef39b3e239ff5e7e4a107aa22e65e",
-      "contentChanged": true,
+      "contentChanged": false,
       "note": "Conferma il meccanismo gratuito, non la gara di ogni turno.",
-      "status": "CHANGED",
-      "httpStatus": 200,
-      "contentType": "text/html; charset=utf-8",
-      "error": null
+      "status": "BLOCKED",
+      "httpStatus": 403,
+      "error": "HTTP 403"
     },
     {
       "id": "sportytv-official",
@@ -1728,7 +1710,7 @@
       "role": "canale free-to-air e competizioni",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": false,
-      "checkedAt": "2026-12-11T15:23:03Z",
+      "checkedAt": "2026-12-12T09:45:15Z",
       "lastSuccessAt": null,
       "contentHash": null,
       "contentChanged": false,
@@ -1749,15 +1731,14 @@
       "role": "annuncio del canale gratuito",
       "automation": "HEALTH_ONLY",
       "priorityMilan": false,
-      "checkedAt": "2026-12-11T15:23:03Z",
+      "checkedAt": "2026-12-12T09:45:16Z",
       "lastSuccessAt": "2026-12-11T15:23:03Z",
       "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "contentChanged": false,
       "note": "Annuncio del pacchetto; selezione puntuale da verificare.",
-      "status": "OK",
-      "httpStatus": 202,
-      "contentType": "text/html",
-      "error": null
+      "status": "BLOCKED",
+      "httpStatus": 403,
+      "error": "HTTP 403"
     },
     {
       "id": "cazetv-streams",
@@ -1770,8 +1751,8 @@
       "role": "palinsesto video ufficiale",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": false,
-      "checkedAt": "2026-12-11T15:23:03Z",
-      "lastSuccessAt": "2026-12-11T15:23:04Z",
+      "checkedAt": "2026-12-12T09:45:16Z",
+      "lastSuccessAt": "2026-12-12T09:45:17Z",
       "contentHash": "33c05bbb5a24f8ed7af253dc07d052b0fbe45e340e34cb8739a8d6994924ecd0",
       "contentChanged": false,
       "note": "Un video programmato deve essere verificato come diretta integrale e autorizzata.",
@@ -1791,7 +1772,7 @@
       "role": "palinsesto candidato",
       "automation": "HEALTH_AND_CANDIDATES",
       "priorityMilan": false,
-      "checkedAt": "2026-12-11T15:23:04Z",
+      "checkedAt": "2026-12-12T09:45:17Z",
       "lastSuccessAt": null,
       "contentHash": null,
       "contentChanged": false,
@@ -1811,8 +1792,8 @@
       "role": "copertura candidata",
       "automation": "HEALTH_ONLY",
       "priorityMilan": false,
-      "checkedAt": "2026-12-11T15:23:04Z",
-      "lastSuccessAt": "2026-12-11T15:23:05Z",
+      "checkedAt": "2026-12-12T09:45:17Z",
+      "lastSuccessAt": "2026-12-12T09:45:18Z",
       "contentHash": "11dc98acd645b5c85762dc1294f4a5e14bf2219d66751c47f610f0ea552f3405",
       "contentChanged": false,
       "note": "L’inclusione della Serie A non prova che la partita sia gratuita.",
