@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:23:21Z",
+  "generatedAt": "2026-12-29T20:08:39Z",
   "policy": "REVIEW_ONLY",
   "note": "Questi elementi non sono conferme e non appaiono tra le dirette gratuite finché non vengono revisionati.",
   "candidates": [
@@ -15,7 +15,7 @@
       "broadcaster": "Digi Sport 2 — palinsesto",
       "sourceId": "digi-program-2",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-29T07:23:07Z",
+      "detectedAt": "2026-12-29T20:08:22Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -33,7 +33,7 @@
       "broadcaster": "Digi Sport 3 — palinsesto",
       "sourceId": "digi-program-3",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-3",
-      "detectedAt": "2026-12-29T07:23:08Z",
+      "detectedAt": "2026-12-29T20:08:24Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -51,7 +51,7 @@
       "broadcaster": "Digi Sport 1 — palinsesto",
       "sourceId": "digi-program-1",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-1",
-      "detectedAt": "2026-12-29T07:23:06Z",
+      "detectedAt": "2026-12-29T20:08:21Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -69,7 +69,7 @@
       "broadcaster": "Digi Sport 2 — palinsesto",
       "sourceId": "digi-program-2",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-29T07:23:07Z",
+      "detectedAt": "2026-12-29T20:08:22Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -87,7 +87,7 @@
       "broadcaster": "Digi Sport 3 — palinsesto",
       "sourceId": "digi-program-3",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-3",
-      "detectedAt": "2026-12-29T07:23:08Z",
+      "detectedAt": "2026-12-29T20:08:24Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -105,7 +105,7 @@
       "broadcaster": "Digi Sport 4 — palinsesto",
       "sourceId": "digi-program-4",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-4",
-      "detectedAt": "2026-12-29T07:23:09Z",
+      "detectedAt": "2026-12-29T20:08:26Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -123,7 +123,7 @@
       "broadcaster": "Digi Sport 3 — palinsesto",
       "sourceId": "digi-program-3",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-3",
-      "detectedAt": "2026-12-29T07:23:08Z",
+      "detectedAt": "2026-12-29T20:08:24Z",
       "mediaSignals": [
         "LIVE",
         "HIGHLIGHTS"
@@ -142,7 +142,7 @@
       "broadcaster": "Digi Sport 1 — palinsesto",
       "sourceId": "digi-program-1",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-1",
-      "detectedAt": "2026-12-29T07:23:06Z",
+      "detectedAt": "2026-12-29T20:08:21Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -160,7 +160,7 @@
       "broadcaster": "Digi Sport 1 — palinsesto",
       "sourceId": "digi-program-1",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-1",
-      "detectedAt": "2026-12-29T07:23:06Z",
+      "detectedAt": "2026-12-29T20:08:21Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -178,7 +178,7 @@
       "broadcaster": "Digi Sport 4 — palinsesto",
       "sourceId": "digi-program-4",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-4",
-      "detectedAt": "2026-12-29T07:23:09Z",
+      "detectedAt": "2026-12-29T20:08:26Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -196,7 +196,7 @@
       "broadcaster": "Digi Sport 3 — palinsesto",
       "sourceId": "digi-program-3",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-3",
-      "detectedAt": "2026-12-29T07:23:08Z",
+      "detectedAt": "2026-12-29T20:08:24Z",
       "mediaSignals": [
         "LIVE",
         "HIGHLIGHTS"
@@ -215,7 +215,7 @@
       "broadcaster": "Digi Sport 1 — palinsesto",
       "sourceId": "digi-program-1",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-1",
-      "detectedAt": "2026-12-29T07:23:06Z",
+      "detectedAt": "2026-12-29T20:08:21Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -233,7 +233,7 @@
       "broadcaster": "Digi Sport 2 — palinsesto",
       "sourceId": "digi-program-2",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-2",
-      "detectedAt": "2026-12-29T07:23:07Z",
+      "detectedAt": "2026-12-29T20:08:22Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -251,7 +251,7 @@
       "broadcaster": "Digi Sport 3 — palinsesto",
       "sourceId": "digi-program-3",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-3",
-      "detectedAt": "2026-12-29T07:23:08Z",
+      "detectedAt": "2026-12-29T20:08:24Z",
       "mediaSignals": [
         "LIVE",
         "HIGHLIGHTS"
@@ -270,7 +270,7 @@
       "broadcaster": "Digi Sport 4 — palinsesto",
       "sourceId": "digi-program-4",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-4",
-      "detectedAt": "2026-12-29T07:23:09Z",
+      "detectedAt": "2026-12-29T20:08:26Z",
       "mediaSignals": [
         "LIVE"
       ],
@@ -288,7 +288,7 @@
       "broadcaster": "Digi Sport 1 — palinsesto",
       "sourceId": "digi-program-1",
       "sourceUrl": "https://www.digisport.ro/program-tv/digisport-1",
-      "detectedAt": "2026-12-29T07:23:06Z",
+      "detectedAt": "2026-12-29T20:08:21Z",
       "mediaSignals": [
         "LIVE"
       ],
